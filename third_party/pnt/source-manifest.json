@@ -1,0 +1,68 @@
+{
+  "repository": "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd",
+  "commit": "2e6b8d28eafa94b4ef12bcc8e96283be74492dc7",
+  "files": [
+    {
+      "path": "PrimeNumberTheoremAnd/MediumPNT.lean",
+      "git_blob": "e4bfe358d62e9deecf6e83b25abba856582e4d83"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/MellinCalculus.lean",
+      "git_blob": "6096221a3811e52c97f409f62e6877240efb34ca"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/SmoothExistence.lean",
+      "git_blob": "19ce005e8c5290ec07016dfe2f2538744e05ba45"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+      "git_blob": "7a0f020e63494fd8d075d93c6d6be2f9137c5a82"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/ZetaConj.lean",
+      "git_blob": "0a4df951058587ecdd0cd46fee52d9b887f1603f"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/Auxiliary.lean",
+      "git_blob": "96cdc79dd8d32526cbb74f0a12aaab1df9c58d29"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean",
+      "git_blob": "920bd153ac676f98569f632f1f93c9e8950bc70a"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/EulerMaclaurin.lean",
+      "git_blob": "f540ad67ffe25d10b0317b5c000e67345b698880"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/Fourier.lean",
+      "git_blob": "808bc69d720481c6c88ded8796f3dfe7dddd9b93"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+      "git_blob": "caf5506b4a00e0cfcf5c0128871ee68970b1520f"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean",
+      "git_blob": "47396016d472246e49eab0380904d7103b7f9de7"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/Sobolev.lean",
+      "git_blob": "b18dd3b4c50cf5fb09b6a4fd711f20768c586bd1"
+    },
+    {
+      "path": "PrimeNumberTheoremAnd/Rectangle.lean",
+      "git_blob": "5e9d691d3269129274cd218f8913f01ada972246"
+    }
+  ],
+  "transformations": [
+    "Remove only blueprint attributes, preserving newline count",
+    "Turn blueprint_comment documentation into ordinary comments",
+    "Remove Architect metadata import",
+    "Remove lang.lemmaCmd syntax-compatibility option",
+    "One pinned-API substitution: Integrable.piecewise Smeas.nullMeasurableSet to Integrable.piecewise Smeas",
+    "Two pinned-API renamings: ENNReal.addLECancellable_iff_ne_top to ENNReal.addLECancellable_iff_ne",
+    "Add prominent source/provenance/modification notices; preserve existing copyright headers"
+  ],
+  "noticeFilePresentUpstream": false
+}

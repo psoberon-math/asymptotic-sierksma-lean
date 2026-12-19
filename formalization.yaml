@@ -1,0 +1,86 @@
+version: "v0.4"
+project:
+  name: "Asymptotically sharp bounds for the number of Tverberg partitions"
+  description: >-
+    Formalizes the two cases of Theorem 1 of arXiv:2612.22686v1, with
+    the matching clustered upper benchmark for the attained minima.
+  authors: ["Pablo Soberón", "Aleksey Lopez"]
+  responsible_maintainers: ["Pablo Soberón", "Aleksey Lopez"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.CO", "math.AT"]
+  msc2020: ["52A35", "55M20"]
+sources:
+  - title: "Asymptotically sharp bounds for the number of Tverberg partitions"
+    authors: ["Aleksey Lopez", "Pablo Soberón"]
+    id: "arXiv:2612.22686v1"
+    type: "paper"
+    location: "https://arxiv.org/abs/2612.22686v1"
+    relationship: formalizes
+    note: "Theorem 1. Paper authorship is distinct from authorship of the Lean formalization."
+  - title: "Prime Number Theorem and More"
+    id: "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/2e6b8d28eafa94b4ef12bcc8e96283be74492dc7"
+    type: "formalization"
+    relationship: adapts
+    license: "Apache-2.0"
+    note: "See third_party/pnt for the preserved upstream notices and port description."
+status:
+  scope: >-
+    Theorem 1: arbitrary r for affine maps, prime powers for continuous
+    maps, counting unordered partitions of the original labeled vertices.
+    The declared minima are attained. Not a certificate of the topological
+    selection lemma, the arbitrary equivariant-map remark, or the paper as a whole.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI ChatGPT; exact development model identifier not retained (a mix between 6.1, 6.2, 6.3, and dot)"]
+      framework: "ChatGPT Work Mode"
+      tool_setup: "AI-assisted Lean proof development and statement audits; sandboxed Comparator and bundled independent kernels."
+      cost:
+        wall_time: "not tracked for complete development"
+        spend_usd: "not tracked"
+        hardware: "managed Linux and GitHub Actions"
+  spend_usd: "not tracked"
+  notes: "The theorem is due to the paper authors; the Lean formalization was developed with substantial AI assistance. Formalizer attribution and responsible-maintainer consent require confirmation."
+fidelity:
+  divergences: >-
+    A uniform integer exponential base in simplex dimension replaces the
+    paper's big-O expression. The bound is recovered since
+    n=(d+1)(r-1) is at most 2dr. The affine proof ranges over indexed
+    vertex configurations and uses their unique affine extensions.
+review:
+  status: "Reviewed by P. Soberón"
+  reviewers: ["Pablo Soberón"]
+  notes: "The underlying proof modules passed Comparator; definition verification was done by the reviewer."
+alignment:
+  namespace: "AsymptoticSierksma"
+  statements:
+    - source: "Theorem 1, affine lower bound"
+      lean: "AsymptoticSierksma.uniform_affine_sierksma"
+      module: "AsymptoticSierksma.UniformAffine"
+      status: proved
+      note: "A single integer base for all dimensions and all r at least two."
+    - source: "Theorem 1 and subsequent sharpness discussion, affine minimum"
+      lean: "AsymptoticSierksma.uniform_affine_sandwich"
+      module: "AsymptoticSierksma.UniformAffine"
+      status: proved
+      note: "Uniform lower bound and the exact factorial upper benchmark."
+    - source: "Theorem 1 and subsequent sharpness discussion, continuous prime-power minimum"
+      lean: "AsymptoticSierksma.sharp_continuous_primePower_sandwich"
+      module: "AsymptoticSierksma.SharpSandwich"
+      status: proved
+      note: "Explicit base 16 and the exact factorial upper benchmark."
+    - source: "Theorem 1, existence of an affine minimizer"
+      lean: "AsymptoticSierksma.affineMinimumPartitionCount_attained"
+      module: "AsymptoticSierksma.SharpSandwich"
+      status: proved
+      note: "Ensures the minimum is a count of an actual configuration."
+    - source: "Theorem 1, existence of a continuous minimizer"
+      lean: "AsymptoticSierksma.continuousMinimumPartitionCount_attained"
+      module: "AsymptoticSierksma.SharpSandwich"
+      status: proved
+      note: "Ensures the minimum is a count of an actual continuous map."
+acknowledgements: "Lean, Mathlib, Prime Number Theorem and More, and the Palomar verification template. See the upstream notices included with the vendored material."

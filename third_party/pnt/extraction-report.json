@@ -1,0 +1,110 @@
+[
+  {
+    "path": "PrimeNumberTheoremAnd/MediumPNT.lean",
+    "git_blob": "e4bfe358d62e9deecf6e83b25abba856582e4d83",
+    "sha256_upstream": "a4c111e27b284d3851ace0a34234c2190cee04f0961685701cbe7cf769ef322a",
+    "sha256_extracted": "861f30424a749601d55bc0139be98001b95b7ca01a6f1f8ca62e1a24f14a85f8",
+    "blueprint_attributes": 39,
+    "proof_patches": []
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/MellinCalculus.lean",
+    "git_blob": "6096221a3811e52c97f409f62e6877240efb34ca",
+    "sha256_upstream": "c64ab686482d55a72f649aa5a507686732994419fc62b61f802aa6f565e41ada",
+    "sha256_extracted": "d7a2090cee1a26b9f5882f2ff7d43c38121e8c5920fb188db165f29778de9807",
+    "blueprint_attributes": 20,
+    "proof_patches": [
+      "MellinOfSmooth1a: pinned Integrable.piecewise takes MeasurableSet"
+    ]
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/SmoothExistence.lean",
+    "git_blob": "19ce005e8c5290ec07016dfe2f2538744e05ba45",
+    "sha256_upstream": "34ac386ebffe311530752b07b3e88fa85f441fcd42695703be47f1085537a469",
+    "sha256_extracted": "a084d098fb9e4f7d5c8492cf90ebe7255573fe172eb4c035d52ebcc81e9f3f05",
+    "blueprint_attributes": 1,
+    "proof_patches": []
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+    "git_blob": "7a0f020e63494fd8d075d93c6d6be2f9137c5a82",
+    "sha256_upstream": "0c5d904863f0416eaf3d20e8dc9249277fd87a9ae572dd68536283143fef4e5f",
+    "sha256_extracted": "4667b28c6a58f7cb97b3a4411a964272423c126a1551a3d8e9caf1458734b66c",
+    "blueprint_attributes": 38,
+    "proof_patches": [
+      "Two uses: ENNReal.addLECancellable_iff_ne_top renamed to pinned addLECancellable_iff_ne"
+    ]
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/ZetaConj.lean",
+    "git_blob": "0a4df951058587ecdd0cd46fee52d9b887f1603f",
+    "sha256_upstream": "235ffda3626e93b340be50d68062b8a01427c47495eac83ee6b6173ddeb32cd2",
+    "sha256_extracted": "7f84552aae96cb48ba4dad16da3548672b92a41d9be40331b2f3dfbb3f5d2155",
+    "blueprint_attributes": 3,
+    "proof_patches": []
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/Auxiliary.lean",
+    "git_blob": "96cdc79dd8d32526cbb74f0a12aaab1df9c58d29",
+    "sha256_upstream": "0ca590fc33ff5865194aa4b07ab7464cd946b9d168188d24e5e5a204aff35f4a",
+    "sha256_extracted": "73a628f25c03e5ea298269a1673bc3a7530003e988a20182b0889b67b09f036e",
+    "blueprint_attributes": 0,
+    "proof_patches": []
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean",
+    "git_blob": "920bd153ac676f98569f632f1f93c9e8950bc70a",
+    "sha256_upstream": "d0011bbcabadc9407ac3bb2c8950eff0a421f2b84c57a6743651dbe9f9483134",
+    "sha256_extracted": "2eca37914cdec0242d38b3050aa2553d254f4555288cdb136d78d7d01b760654",
+    "blueprint_attributes": 0,
+    "proof_patches": []
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/EulerMaclaurin.lean",
+    "git_blob": "f540ad67ffe25d10b0317b5c000e67345b698880",
+    "sha256_upstream": "349a2be84b697c6262f57c61a91e739c9d78f45ba73751a1404a21a29e7b6f48",
+    "sha256_extracted": "432130de569a7346c0e979e1a1e25f0c009cc3e097135ec8a1e90f76a327bbf9",
+    "blueprint_attributes": 0,
+    "proof_patches": []
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/Fourier.lean",
+    "git_blob": "808bc69d720481c6c88ded8796f3dfe7dddd9b93",
+    "sha256_upstream": "2d0db674f3c315e868b1c22e14d12e39657edcf7496102e4571f1ea08fe7be80",
+    "sha256_extracted": "8cccaab4a588da99a3d57afc74993f11396596a34774a6a155c05995f0ceb6ed",
+    "blueprint_attributes": 0,
+    "proof_patches": []
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+    "git_blob": "caf5506b4a00e0cfcf5c0128871ee68970b1520f",
+    "sha256_upstream": "f1e4efd2c10fb20ce9626b3743fdc745d1197900f714564d9bd13447d556dc2d",
+    "sha256_extracted": "250f5bf285e16b91fca4395f549f9a5eeb42aca6f78fde23484aacd8a36bd6cb",
+    "blueprint_attributes": 0,
+    "proof_patches": []
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean",
+    "git_blob": "47396016d472246e49eab0380904d7103b7f9de7",
+    "sha256_upstream": "31d2a5b29ed79f39b1a9a88eb3adc435a743ec162d3ad4894e35bb1bdb9914e4",
+    "sha256_extracted": "669d75ca83fdceb5b636241415cb2cf5f21a99fba200d0a372f10ff931ef193d",
+    "blueprint_attributes": 10,
+    "proof_patches": []
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/Sobolev.lean",
+    "git_blob": "b18dd3b4c50cf5fb09b6a4fd711f20768c586bd1",
+    "sha256_upstream": "1dc0e3a77d5381dd71e900083e0bcc0d75a3bfd32bdd1c6f3ae3632da1a22d6f",
+    "sha256_extracted": "f97f38a77a05214ccfc1041b56aa62ec6901c8136cd7af86a4e3ed1961fc6ed4",
+    "blueprint_attributes": 0,
+    "proof_patches": []
+  },
+  {
+    "path": "PrimeNumberTheoremAnd/Rectangle.lean",
+    "git_blob": "5e9d691d3269129274cd218f8913f01ada972246",
+    "sha256_upstream": "ded715907b18b6d9765631302a39487fa161fda6988e7d9bd99ebab3a9fd590e",
+    "sha256_extracted": "bb0260945a1fb620ebdd926a3beb64ecc3e0009be955faaff58b2277898dcf93",
+    "blueprint_attributes": 1,
+    "proof_patches": []
+  }
+]

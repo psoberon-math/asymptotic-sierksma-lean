@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AsymptoticSierksma.uniform_affine_sierksma",
+    "AsymptoticSierksma.uniform_affine_sandwich",
+    "AsymptoticSierksma.affineMinimumPartitionCount_attained",
+    "AsymptoticSierksma.continuousMinimumPartitionCount_attained",
+    "AsymptoticSierksma.sharp_continuous_primePower_sandwich"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
