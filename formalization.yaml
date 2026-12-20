@@ -4,7 +4,7 @@ project:
   description: >-
     Formalizes the two cases of Theorem 1 of arXiv:2612.22686v1, with
     the matching clustered upper benchmark for the attained minima.
-  authors: ["Pablo Soberón", "Aleksey Lopez"]
+  authors: ["Pablo Soberón"]
   responsible_maintainers: ["Pablo Soberón", "Aleksey Lopez"]
   license: "Apache-2.0"
 classification:
@@ -24,6 +24,13 @@ sources:
     relationship: adapts
     license: "Apache-2.0"
     note: "See third_party/pnt for the preserved upstream notices and port description."
+related_formalizations:
+  - id: "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/2e6b8d28eafa94b4ef12bcc8e96283be74492dc7"
+    relationship: adapts
+    note: >-
+      This project vendors and adapts Lean material from this pinned revision
+      for the prime-gap estimate used in the affine bound. See third_party/pnt
+      for the port description and preserved upstream notices.
 status:
   scope: >-
     Theorem 1: arbitrary r for affine maps, prime powers for continuous
@@ -44,7 +51,7 @@ automation:
         spend_usd: "not tracked"
         hardware: "managed Linux and GitHub Actions"
   spend_usd: "not tracked"
-  notes: "The theorem is due to the paper authors; the Lean formalization was developed with substantial AI assistance. Formalizer attribution and responsible-maintainer consent require confirmation."
+  notes: "The theorem is due to the paper authors; the Lean formalization was developed by Pablo Soberón using LLMs."
 fidelity:
   divergences: >-
     A uniform integer exponential base in simplex dimension replaces the
