@@ -20,4 +20,7 @@ bash scripts/verify.sh
 
 This checks the Lean source limits, fetches the pinned Mathlib cache, runs Comparator with its sandboxed Solution build, and replays the proof with Lean, NanoDa and con-ron. The concrete definitions in the Challenge are fixed; only the five theorem proofs are holes. Challenge holes are intentional; none may be used by the Solution. Proof modules and vendored PNT+ files were copied unchanged from the existing certificate; only the entry point and release materials are new.
 
+## Credits and maintenance
 
+Pablo Soberón developed the Lean formalization with AI assistance.
+Pablo Soberón and Aleksey Lopez have agreed to serve as responsible maintainers.
